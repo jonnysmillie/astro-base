@@ -17,18 +17,18 @@ A minimal, modern starter template for building fast websites with Astro. This t
 
 ### Core Framework
 
-- **Astro** `^5.16.6` - The web framework for content-driven websites
+- **Astro** `^7.4.13` - The web framework for content-driven websites
 
 ### Integrations
 
-- **@astrojs/react** `^4.4.2` - React integration for Astro
-- **@astrojs/mdx** `^4.3.13` - MDX support for writing JSX in Markdown
+- **@astrojs/react** `^7.1.9` - React integration for Astro
+- **@astrojs/mdx** `^8.1.6` - MDX support for writing JSX in Markdown
 - **astro-icon** `^1.1.5` - Icon component library
 
 ### Styling
 
-- **tailwindcss** `^4.1.18` - Utility-first CSS framework
-- **@tailwindcss/vite** `^4.1.18` - Tailwind CSS Vite plugin
+- **tailwindcss** `^4.3.5` - Utility-first CSS framework
+- **@tailwindcss/vite** `^4.3.5` - Tailwind CSS Vite plugin
 - **@tailwindcss/typography** `^0.5.19` - Typography plugin for beautiful markdown styling
 - **sass** `^1.97.2` - CSS preprocessor
 
